@@ -1,0 +1,14 @@
+#-----------------------------------------------------------
+# Vivado v2023.1 (64-bit)
+# SW Build 3865809 on Sun May  7 15:05:29 MDT 2023
+# IP Build 3864474 on Sun May  7 20:36:21 MDT 2023
+# SharedData Build 3865790 on Sun May 07 13:33:03 MDT 2023
+# Start of session at: Mon May  5 09:38:46 2025
+# Process ID: 16972
+# Current directory: D:/dsd project/cameraInterfacing/cameraInterfacing.runs/synth_1
+# Command line: vivado.exe -log frameFreeze_wrapper.vds -product Vivado -mode batch -messageDb vivado.pb -notrace -source frameFreeze_wrapper.tcl
+# Log file: D:/dsd project/cameraInterfacing/cameraInterfacing.runs/synth_1/frameFreeze_wrapper.vds
+# Journal file: D:/dsd project/cameraInterfacing/cameraInterfacing.runs/synth_1\vivado.jou
+# Running On: DESKTOP-UAIE4FH, OS: Windows, CPU Frequency: 1996 MHz, CPU Physical cores: 8, Host memory: 7418 MB
+#-----------------------------------------------------------
+source frameFreeze_wrapper.tcl -notrace
